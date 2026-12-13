@@ -1,3 +1,5 @@
 addım,əvvəl_sətir,sonra_sətir,təsir_edən_sətir,səbəb
 orders dublikat,61555,61202,353,Tam eyni sətirlər (unikallıq)
 customers dublikat,2224,2202,22,Tam eyni sətirlər (unikallıq)
+status kiçik hərf,61202,61202,15335,Completed/completed eyni dəyərdir (ardıcıllıq)
+city normallaşdırma,2202,2202,1343,"11 variant 4 şəhərə endirildi, uyğunlaşmayan: 0 (ardıcıllıq)"

@@ -30,5 +30,23 @@ customers = customers.drop_duplicates()
 log("customers dublikat", b, len(customers), b - len(customers), "Tam eyni sətirlər (unikallıq)")
 
 # ===== YENİ ADDIMLAR BURADAN AŞAĞI ƏLAVƏ OLUNACAQ =====
+# ===== ADDIM 2: status normallaşdırma =====
+before_vals = orders["status"].copy()
+orders["status"] = orders["status"].str.strip().str.lower()
+changed = (before_vals != orders["status"]).sum()
+log("status kiçik hərf", len(orders), len(orders), changed, "Completed/completed eyni dəyərdir (ardıcıllıq)")
+
+# ===== ADDIM 3: city normallaşdırma =====
+CITY_MAP = {
+    "bakı": "Bakı", "baku": "Bakı", "baki": "Bakı",
+    "gəncə": "Gəncə", "gence": "Gəncə", "ganja": "Gəncə",
+    "sumqayıt": "Sumqayıt", "sumgait": "Sumqayıt",
+    "lənkəran": "Lənkəran", "lankaran": "Lənkəran",
+}
+before_vals = customers["city"].copy()
+customers["city"] = customers["city"].str.strip().str.lower().map(CITY_MAP)
+unmapped = customers["city"].isna().sum()
+changed = (before_vals != customers["city"]).sum()
+log("city normallaşdırma", len(customers), len(customers), changed, f"11 variant 4 şəhərə endirildi, uyğunlaşmayan: {unmapped} (ardıcıllıq)")
 
 print(open(LOG, encoding="utf-8").read())
