@@ -65,4 +65,8 @@ log("boş amount sil", b, len(orders), b - len(orders), "amount boşdur (N/A), d
 b = len(orders)
 orders = orders[orders["amount"] >= 0]
 log("mənfi amount sil", b, len(orders), b - len(orders), "Məbləğ mənfi ola bilməz (düzgünlük)")
+# ===== ADDIM 8: outlier amount =====
+b = len(orders)
+orders = orders[orders["amount"] <= 1000]
+log("outlier amount sil", b, len(orders), b - len(orders), "amount > 1000, median ~33 olduğu halda qeyri-real (dəqiqlik)")
 print(open(LOG, encoding="utf-8").read())
