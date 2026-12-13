@@ -42,7 +42,7 @@ Silinməyən: müştərisi tapılmayan \*\*793\*\* sifariş saxlandı (city = "N
 
 \## 3. Outlier əsası
 
-Median \~33, 75%-lik kvantil 56.87, maksimum 150630. Məbləğlər təxminən lognormal paylanıb; 1000 bu paylanmanın medianından təxminən 4 standart sapma yuxarıdadır, yəni təbii dəyər kimi çox az ehtimallıdır. Bu sətirləri \*\*sildim\*\*, çünki bir neçə nəhəng dəyər cəmi gəliri təhrif edirdi. Məhdudiyyət: 1000 həddi özüm seçdiyim qərardır.
+Median \~33, 75%-lik kvantil 56.87, maksimum 150630. Məbləğlər təxminən lognormal paylanıb; 1000 həddi lognormal paylanmanın loqarifmik miqyasında medianından təxminən 4 standart sapma yuxarıdadır., yəni təbii dəyər kimi çox az ehtimallıdır. Bu sətirləri \*\*sildim\*\*, çünki bir neçə nəhəng dəyər cəmi gəliri təhrif edirdi. Məhdudiyyət: 1000 həddi özüm seçdiyim qərardır.
 
 
 
@@ -74,7 +74,7 @@ Polars təxminən \*\*3.06 dəfə\*\* sürətlidir. Hər iki pivot eynidir (`np.
 
 \## 6. Maraqlı məsləhətlər
 
-\- (öz sözlərinizlə bir cümlə yazın: `df.sample(15, random\_state=1)`)
+\- `df.sample(15, random\_state=1)` ilə faylın təsadüfi sətirlərinə baxdım. `head()` yalnız əvvəli göstərir, bu isə ortadakı problemləri də göstərir.
 
-\- (öz sözlərinizlə bir cümlə yazın: `lf.explain(optimized=True)`)
+\- `lf.explain(optimized=True)` ilə gördüm ki, Polars `amount` filtrlərini CSV oxunarkən tətbiq edir, yəni lazımsız sətirləri yaddaşa yükləmir.
 
