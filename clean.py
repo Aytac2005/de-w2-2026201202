@@ -61,4 +61,8 @@ log("2027 tarixi sil", b, len(orders), b - len(orders), "Data 2026-ya aiddir, g�
 b = len(orders)
 orders = orders[orders["amount"].notna()]
 log("boş amount sil", b, len(orders), b - len(orders), "amount boşdur (N/A), doldurmaq uydurma gəlir yaradar (tamlıq)")
+# ===== ADDIM 7: mənfi amount =====
+b = len(orders)
+orders = orders[orders["amount"] >= 0]
+log("mənfi amount sil", b, len(orders), b - len(orders), "Məbləğ mənfi ola bilməz (düzgünlük)")
 print(open(LOG, encoding="utf-8").read())

@@ -6,3 +6,4 @@ city normallaşdırma,2202,2202,1343,"11 variant 4 şəhərə endirildi, uyğunl
 tarix çevrilməsi,61202,61202,61202,"order_date mətndən datetime tipinə, format dd.mm.yyyy (düzgünlük)"
 2027 tarixi sil,61202,61095,107,"Data 2026-ya aiddir, gələcək tarix səhvdir (vaxtında olma)"
 boş amount sil,61095,60913,182,"amount boşdur (N/A), doldurmaq uydurma gəlir yaradar (tamlıq)"
+mənfi amount sil,60913,60628,285,Məbləğ mənfi ola bilməz (düzgünlük)
