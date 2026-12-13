@@ -1,0 +1,3 @@
+addım,əvvəl_sətir,sonra_sətir,təsir_edən_sətir,səbəb
+orders dublikat,61555,61202,353,Tam eyni sətirlər (unikallıq)
+customers dublikat,2224,2202,22,Tam eyni sətirlər (unikallıq)
