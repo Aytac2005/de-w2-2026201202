@@ -8,3 +8,4 @@ tarix çevrilməsi,61202,61202,61202,"order_date mətndən datetime tipinə, for
 boş amount sil,61095,60913,182,"amount boşdur (N/A), doldurmaq uydurma gəlir yaradar (tamlıq)"
 mənfi amount sil,60913,60628,285,Məbləğ mənfi ola bilməz (düzgünlük)
 outlier amount sil,60628,60509,119,"amount > 1000, median ~33 olduğu halda qeyri-real (dəqiqlik)"
+merge: müştərisi tapılmayan,60509,60509,793,"Müştəri cədvəlində yoxdur, silinmədi, city=Naməlum (tamlıq)"
