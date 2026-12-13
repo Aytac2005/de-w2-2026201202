@@ -57,4 +57,8 @@ log("tarix çevrilməsi", len(orders), len(orders), len(orders), "order_date mə
 b = len(orders)
 orders = orders[orders["order_date"].dt.year <= 2026]
 log("2027 tarixi sil", b, len(orders), b - len(orders), "Data 2026-ya aiddir, gələcək tarix səhvdir (vaxtında olma)")
+# ===== ADDIM 6: boş amount =====
+b = len(orders)
+orders = orders[orders["amount"].notna()]
+log("boş amount sil", b, len(orders), b - len(orders), "amount boşdur (N/A), doldurmaq uydurma gəlir yaradar (tamlıq)")
 print(open(LOG, encoding="utf-8").read())

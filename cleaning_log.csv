@@ -5,3 +5,4 @@ status kiçik hərf,61202,61202,15335,Completed/completed eyni dəyərdir (ardı
 city normallaşdırma,2202,2202,1343,"11 variant 4 şəhərə endirildi, uyğunlaşmayan: 0 (ardıcıllıq)"
 tarix çevrilməsi,61202,61202,61202,"order_date mətndən datetime tipinə, format dd.mm.yyyy (düzgünlük)"
 2027 tarixi sil,61202,61095,107,"Data 2026-ya aiddir, gələcək tarix səhvdir (vaxtında olma)"
+boş amount sil,61095,60913,182,"amount boşdur (N/A), doldurmaq uydurma gəlir yaradar (tamlıq)"
