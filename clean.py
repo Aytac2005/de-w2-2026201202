@@ -49,4 +49,12 @@ unmapped = customers["city"].isna().sum()
 changed = (before_vals != customers["city"]).sum()
 log("city normallaşdırma", len(customers), len(customers), changed, f"11 variant 4 şəhərə endirildi, uyğunlaşmayan: {unmapped} (ardıcıllıq)")
 
+# ===== ADDIM 4: tarix çevrilməsi =====
+orders["order_date"] = pd.to_datetime(orders["order_date"], format="%d.%m.%Y")
+log("tarix çevrilməsi", len(orders), len(orders), len(orders), "order_date mətndən datetime tipinə, format dd.mm.yyyy (düzgünlük)")
+
+# ===== ADDIM 5: 2027 tarixləri =====
+b = len(orders)
+orders = orders[orders["order_date"].dt.year <= 2026]
+log("2027 tarixi sil", b, len(orders), b - len(orders), "Data 2026-ya aiddir, gələcək tarix səhvdir (vaxtında olma)")
 print(open(LOG, encoding="utf-8").read())
